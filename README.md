@@ -11,7 +11,8 @@ Incluido: Registro, consulta, filtro por estado, asignación, resolución con co
 Excluido: WhatsApp, inventario, pagos y facturación.
 
 ## Archivos
-ESTOS ARCHIVOS ESTAN DE FORMA LOCAL Y NO SE ENCUENTRAN EN GITHUB <br>
+LINK GOOGLE DRIVE: https://drive.google.com/drive/folders/1CXZY0JHU2T7ByWJMiy3gb86ChmDS-i0O?usp=sharing <br>
+UBICACION ARCHIVOS GOOGLE DRIVE: Julio_Formacion_Diciembre_2026 / Trabajo  <br>
 
 1). Ficha_Caribe_Demo_v01 (Entender el proyecto Caribe Demo) <br>
 2). Ficha_Caribe_Demo_v02 (Ordenar documentos para que cualquier persona pueda encontrarlos de manera rapida) <br>
