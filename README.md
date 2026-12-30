@@ -12,7 +12,7 @@ Excluido: WhatsApp, inventario, pagos y facturación.
 
 ## Archivos
 LINK GOOGLE DRIVE: https://drive.google.com/drive/folders/1CXZY0JHU2T7ByWJMiy3gb86ChmDS-i0O?usp=sharing <br>
-UBICACION ARCHIVOS GOOGLE DRIVE: Julio_Formacion_Diciembre_2026 / Trabajo  <br>
+UBICACION ARCHIVOS GOOGLE DRIVE: Julio_Formacion_Diciembre_2026 / Entregas  <br>
 
 1). Ficha_Caribe_Demo_v01 (Entender el proyecto Caribe Demo) <br>
 2). Ficha_Caribe_Demo_v02 (Ordenar documentos para que cualquier persona pueda encontrarlos de manera rapida) <br>
